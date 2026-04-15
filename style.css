@@ -1,0 +1,32 @@
+form label {
+    display:block;
+    font-size: 20px;
+    margin: 0 0 5px;
+    font-family: cursive;
+}
+
+.input_texto{
+    display: block;
+    width: 50%;
+    margin: 0 0 20px;
+    padding: 10px 0;
+
+}
+
+.btn_enviar{
+    width: 50%;
+    padding: 15px 0;
+    background-color:rgb(219, 193, 154);
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    font-size: 18px;
+    border: none;
+    border-radius: 30px;
+    transition: 0.5S all;
+    cursor: pointer;
+}
+
+.btn_enviar:hover{
+    background-color: rgb(211, 185, 147);
+    transform: scale(1.1);
+}
